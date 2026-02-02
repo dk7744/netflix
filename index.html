@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>netflix</title>
+
+    <style>
+        body {
+            background-image: url(../public/netflix.jpg);
+
+            background-size: cover;
+
+        }
+
+        .shade {
+
+            background-color: rgba(0, 0, 0, 0.5);
+            height: 100vh;
+        }
+
+           main{
+
+            margin-top: 150px;
+           }
+
+           form{
+
+
+            margin-top: 20px;
+           }
+       
+    </style>
+
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+
+
+    <script src="../node_modules/react/umd/react.development.js"></script>
+    <script src="../node_modules/react-dom/umd/react-dom.development.js"></script>
+    <script src="../node_modules/@babel/standalone/babel.js"></script>
+    <script type="text/babel">
+
+
+function  Netflixregister(){
+  return(
+  <form className="text-center text=white my-3">
+    
+    <div className="text-white fs-4" >Ready to watch? Enter your email to create or restart your membership.</div>
+    <div className="d-flex text-center input-group input=group-lg justify-content-center ">
+    <div className="d-flex  w-50 text-center input-group input=group-lg justify-content-center mt-2" >
+        
+        <input type="text" placeholder="Email Addresss"  className="form-control "/>
+        <button className="btn btn-danger mx-2 ">Get Started <span className="bi bi-chevron-right"></span></button>
+        
+       </div> 
+    </div>
+    
+    </form>
+)
+
+}
+
+function NetflixMain(){
+
+
+    return(
+  
+    <main className="text-center text-white">
+
+        <div className="fs-1  fw-bold"> Unlimited movies,<br/> shows, and more    </div>
+        <div className="fs-5 mt-2">  Starts at ₹149. Cancel at any time. </div>
+    </main>
+
+
+    )
+}
+
+  
+
+
+
+    function Netflixheader(){
+
+        return(
+            <div>
+<header className="d-flex justify-content-between p-4 text-white"> 
+    <div className="fs-1 fw-bold text-danger">NETFLIX</div>
+ <div className="d-flex">
+    <div>
+    <div>
+        <div className="input-group"><span className="bi input-group-text bi-translate"></span>
+            <select className="form-select">
+               
+                <option>English</option>
+                <option>Hindi</option>
+                <option>Marathi</option>
+                </select>
+            
+             <button className="btn mx-3 btn-danger"> SignIn</button>
+            </div>
+             
+             </div>
+          
+        
+       </div>
+        </div>
+   
+    </header>
+    
+     </div>
+    
+)
+
+
+    }
+        function Netflix() {
+
+            return (
+
+                <div className="shade">
+                    <Netflixheader />
+                     <NetflixMain/>
+                     <maine className="d-flex aling-item-center justify-content-center">
+                     <Netflixregister/>
+                     </maine>
+                    </div>
+            )
+        }
+
+
+        const root = ReactDOM.createRoot(document.getElementById("root"));
+        root.render(<Netflix/>);
+
+    </script>
+
+
+
+</head>
+
+<body>
+
+    <div id="root"></div>
+
+
+</body>
+
+</html>
